@@ -5,7 +5,7 @@ go 1.27
 toolchain go1.27.4
 
 require (
-	github.com/roadrunner-server/config/v6 v6.0.0
+	github.com/roadrunner-server/config/v6 v6.0.1
 	github.com/roadrunner-server/endure/v2 v2.7.0
 	github.com/roadrunner-server/gzip/v6 v6.0.0
 	github.com/roadrunner-server/http/v6 v6.1.0
